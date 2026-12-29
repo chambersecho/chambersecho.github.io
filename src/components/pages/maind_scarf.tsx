@@ -1,7 +1,5 @@
 import { useEffect } from "react";
 import './maind_scarf.css';
-import eyes2Gif from '../assets/images/Eyes2.gif';
-import { Link } from "react-router-dom";
 
 export const maind_scarf = () => {
     useEffect(() => {
