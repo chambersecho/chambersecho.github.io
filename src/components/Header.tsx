@@ -25,7 +25,7 @@ export const Header = () => {
         <Container fluid>
           <Navbar.Brand>
             <div className="header-left">
-              <span className="title">YIN ANTHONY / Artist & Experimental Animator</span>
+              <span className="title">YIN ANTHONY / Mixed Media Artist</span>
             </div>
           </Navbar.Brand>
           <Navbar.Toggle aria-controls={`offcanvasNavbar-expand-${expanded}`} className="my-navbar-toggler" />
@@ -49,6 +49,15 @@ export const Header = () => {
                     Soapstone
                   </NavDropdown.Item>
                 </NavDropdown> */}
+                <NavDropdown
+                  title="Apparel"
+                  id={`offcanvasNavbarDropdown-expand-${expanded}-2`}
+                >
+                   <NavDropdown.Item as={Link} onClick={linkOnClick} to="/scarf_maind">
+                    Scarf 001
+                  </NavDropdown.Item>
+
+                </NavDropdown>
                 <NavDropdown
                   title="Animation"
                   id={`offcanvasNavbarDropdown-expand-${expanded}-2`}
@@ -93,23 +102,23 @@ export const Header = () => {
                 
                 </NavDropdown> */}
 
-                <NavDropdown
+                {/* <NavDropdown
                   title="Photography"
                   id={`offcanvasNavbarDropdown-expand-${expanded}-2`}
                 >
-                  {/* <NavDropdown.Item as={Link} onClick={linkOnClick} to="/antielab">
+                  <NavDropdown.Item as={Link} onClick={linkOnClick} to="/antielab">
                     Antielab
                   </NavDropdown.Item>
                   <NavDropdown.Item as={Link} onClick={linkOnClick} to="/pride">
                     HK Pride 2019
-                  </NavDropdown.Item> */}
+                  </NavDropdown.Item>
                    <NavDropdown.Item as={Link} onClick={linkOnClick} to="/kodak">
                     Kodak films
                   </NavDropdown.Item>
-                  {/* <NavDropdown.Item as={Link} onClick={linkOnClick} to="/london">
+                  <NavDropdown.Item as={Link} onClick={linkOnClick} to="/london">
                     London
-                  </NavDropdown.Item> */}
-                </NavDropdown>
+                  </NavDropdown.Item>
+                </NavDropdown> */}
                 
                 <Nav.Link as={Link} onClick={linkOnClick} to="/contact">Contact</Nav.Link>
                 {/* <Nav.Link as={Link} onClick={linkOnClick} to="/supportme">$upport Me</Nav.Link> */}
