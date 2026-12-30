@@ -61,9 +61,20 @@ export const MaindScarf = () => {
             </div>
         </Carousel>
 
-        <p>Note</p><br/>
-        NA
-
+        <p>NOTE</p><br/>
+        "havn't stitched anything for a while, <br/>
+        and working on so many things at the same time.<br/>
+        but I have to keep challenging myself with a new mediums<br/>
+        or my brain just doesn't feel right...<br/>
+        I feel guility and uncomfortable sometimes<br/>
+        when I am not learning something newn<br/><br/>
+        you know how it is, if you are a woman, <br/>
+        people just want you to stay the same forever = boring<br/><br/>
+        Anyway, Happy New Year!<br/>
+        I'll be thankful if you don't contact me <br/>
+        for underpaid or exploitative gigs in 2027<br/>
+        Love Ya!<br/>
+        Dec 30 2026 - Yin"
       </main>
     )
   
