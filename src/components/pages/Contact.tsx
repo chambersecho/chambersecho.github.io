@@ -31,7 +31,7 @@ export const Contact = () => {
             <Link className="roseLink" to="">Normally won't reply</Link><br/>if you are not an artist / musician / model / playwright<br/> 
             or independent bookshop that I admire / working with.<br/>
             <br/> 
-            If you ever recieve little handmade gift from me<br/> 
+            If you ever received little handmade gift from me<br/> 
             and want to say Thank You, 
             <br/>you could Venmo me <Link className="bewaterLink" to="https://account.venmo.com/u/yinanthony"> @ yinanthony </Link><br/>
             or pay me any amount on <Link className="snowyLink" to="https://profile.stripe.com/@yinanthony">Stripe </Link><br/>
